@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @My-selforever
-- 👀 I’m interested in Skz
-- 🌱 I’m currently studying for my career
+- 👀 I’m interested in everything
+- 🌱 I’m currently making my career
   
 
 <!---
